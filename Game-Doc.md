@@ -21,11 +21,11 @@ This is a top-down (Eagle Eye View) game where the players shoot at each other w
 
 ## 4. Brief Overview.
 
-### Top Down Shooter
+### Genre
+Top Down Shooter
 
-Name of game genre
-
-### Teens
+### Target Audience
+Teens
 
 People of the age of 13+ who wish to enjoy matches with friends.
 
@@ -58,6 +58,8 @@ Expected 3 Min Timer
 
 ## 6. Credits
 Ali Onque
-*Not Required But will be appreciated*
+
+***Not Required But will be appreciated***  
 Warren Savage - BGM if he feels like it.
+
 Rebecca Jimenez - She arted and I'm using it (This is Final).
