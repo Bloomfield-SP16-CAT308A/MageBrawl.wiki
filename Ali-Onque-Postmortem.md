@@ -1,4 +1,4 @@
-# Poetic Justice's Dagger 
+# The Dagger of Poetic Justice
 
 ## What Went Right
 
